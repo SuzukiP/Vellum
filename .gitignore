@@ -1,0 +1,6 @@
+# 签名钥匙和密码绝对不要放上来
+*.p12
+*.jks
+*.keystore
+*password*
+*.idsig

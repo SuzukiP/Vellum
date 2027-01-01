@@ -1,0 +1,1 @@
+@cantoo/pdf-lib 2.11.1 (MIT), pdfjs-dist 4.10.38 (Apache-2.0), docx-preview 0.4.1 (Apache-2.0), jszip 3.10.2 (MIT), exceljs (MIT), tesseract.js 7 and language data (Apache-2.0), glyphless.ttf from Tesseract (Apache-2.0), OpenCV.js 5 (Apache-2.0)
