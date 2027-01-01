@@ -20,7 +20,7 @@
 | `app/src` | Android 部分（Java） |
 | `app/fast.c` | 图像处理加速，编译后是 `app/www/fast.wasm` |
 | `app/drive.gs` | 自动传 Google Drive 用的 Apps Script |
-| `lib`、`opencv.js` | 用到的开源库，名单和授权在 `lib/NOTICE.txt` |
+| `lib`、`opencv.js` | 用到的开源库，名单在 `lib/NOTICE.txt`，授权在 `lib/licenses` |
 
 ## 自己打包
 
